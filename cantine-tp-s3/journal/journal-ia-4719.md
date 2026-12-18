@@ -14,7 +14,7 @@ Une ligne par demande.
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
 | 1 | 2026-12-18 14:04 | Gemini | Comment avoir le dernier id insere dans la base avec php pdo? | garde parce qu'il n'y a rien a modifie | Tester dans le navigateur en inserant et verification dans la base | 6e73d85 |
-| 2 | 2026-12-18 16:00 | Gemini | Comment ajouter un jour a une date? | garde, la somme avec new DateTime marche | Tester le code dans le navigateur | |
+| 2 | 2026-12-18 16:00 | Gemini | Comment ajouter un jour a une date? | garde, la somme avec new DateTime marche | Tester le code dans le navigateur | bf35d78 |
 
 ## Bilan personnel
 

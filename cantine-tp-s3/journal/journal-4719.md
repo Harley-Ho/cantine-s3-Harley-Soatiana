@@ -14,6 +14,7 @@ Une ligne par tâche (ou par correction importante).
 |---|---|---|---|---|
 | 2026-12-18 13:40 | Dépôt public créé, premier commit « debut » | b45dbc3 | Page d'accueil affichée |  |
 | 2026-12-18 14:39 | T1 | 6e73d85 | Insertion d'une reservation | Harley a cree la route POST /reserver, tout fonctionne bien |
+| 2026-12-18 16:14 | T3 | bf35d78 | N1-15 a N1-24 | |
 
 ## Difficultés rencontrées
 
