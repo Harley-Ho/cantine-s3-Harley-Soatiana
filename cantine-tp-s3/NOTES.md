@@ -89,9 +89,9 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. On peut les contourner facilement et ils ne gerent pas toutes les erreurs. Par exemple la date de debut superieure a la date de fin.
+2. Dans la classe ValidationDisponibilites, on precise dans la requete `WHERE statut='confirmee'` . Si on l'oublie, la somme compterait aussi les couverts annules ce qui causerait une fausse indisponibilite.
+3. On les verifie dans un ordre fixe car certaines regles sont dependantes d'autres regles. Par exemple, on ne peut pas faire des operations sur les dates si elles sont nulles.
 
 ### Niveau 2
 
