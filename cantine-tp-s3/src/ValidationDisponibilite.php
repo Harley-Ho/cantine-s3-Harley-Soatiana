@@ -16,7 +16,7 @@ class ValidationDisponibilite{
             $deja = (int) $requete->fetchColumn();
 
             if ($deja + (int) $couverts > 120) {
-                return 'R4 : plus assez de places le ' . $jour . ' (' . $deja . ' couverts déjà réservés sur 120).';
+                return 'R4 : plus assez de places le '.$jour.' ('.$deja.' couverts déjà réservés sur 120).';
             }
         }
 
