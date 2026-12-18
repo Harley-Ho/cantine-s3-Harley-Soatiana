@@ -13,7 +13,7 @@ Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 2026-12-18 13:40 | Dépôt public créé, premier commit « debut » | b45dbc3 | Page d'accueil affichée |  |
-| 2026-12-18 14:39 | T1 |  |  | Harley a cree la route POST /reserver, tout fonctionne bien |
+| 2026-12-18 14:39 | T1 | 6e73d85 | Insertion d'une reservation | Harley a cree la route POST /reserver, tout fonctionne bien |
 
 ## Difficultés rencontrées
 

@@ -4,6 +4,8 @@ require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
 use App\ValidationDates;
+use App\ValidationDelai;
+use App\ValidationDisponibilite;
 use App\ValidationSaisies;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
@@ -48,8 +50,29 @@ Flight::route('POST /reserver',function () {
 
     $validationSaisies=new ValidationSaisies();
     $validationDates=new ValidationDates();
-    $erreur=$validationSaisies->verifier($client,$menu,$couverts,$pdo) ?? $validationDates->verifier($dateDebut,$dateFin);
-    if ($erreur!==null) {
+    $validationDelai=new ValidationDelai();
+    $validationDisponibilite=new ValidationDisponibilite();
+
+    $erreur=$validationSaisies->verifier($client,$menu,$couverts,$pdo);
+    if($erreur!==null) {
+        afficherAccueil($erreur,'erreur',$saisie,$dateJour);
+        return;
+    }
+
+    $erreur=$validationDates->verifier($dateDebut,$dateFin);
+    if($erreur!==null){
+        afficherAccueil($erreur,'erreur',$saisie,$dateJour);
+        return;
+    }
+
+    $erreur=$validationDelai->verifier($dateJour,$dateDebut);
+    if($erreur!==null){
+        afficherAccueil($erreur,'erreur',$saisie,$dateJour);
+        return;
+    }
+
+    $erreur=$validationDisponibilite->verifier($dateDebut,$dateFin,$couverts,$pdo);
+    if($erreur!==null){
         afficherAccueil($erreur,'erreur',$saisie,$dateJour);
         return;
     }
