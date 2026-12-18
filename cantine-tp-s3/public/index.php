@@ -1,10 +1,10 @@
 <?php
 
-declare(strict_types=1);
-
 require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
+use App\ValidationDates;
+use App\ValidationSaisies;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
 
@@ -45,6 +45,15 @@ Flight::route('POST /reserver',function () {
     ];
 
     $pdo=Database::connexion();
+
+    $validationSaisies=new ValidationSaisies();
+    $validationDates=new ValidationDates();
+    $erreur=$validationSaisies->verifier($client,$menu,$couverts,$pdo) ?? $validationDates->verifier($dateDebut,$dateFin);
+    if ($erreur!==null) {
+        afficherAccueil($erreur,'erreur',$saisie,$dateJour);
+        return;
+    }
+
     $requete=$pdo->prepare('INSERT INTO reservations(client,menu,couverts,date_debut,date_fin,montant,statut,date_reservation)VALUES (?,?,?,?,?,0,\'confirmee\',?)');
     $requete->execute([
         trim($client),

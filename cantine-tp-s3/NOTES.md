@@ -4,10 +4,11 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | RAMANANTSOA Harley-Ho | ETU4719 | Harley-Ho RAMANANTSOA |
+| Étudiant B | RAJAONAH-RATSIMISETRA Soatiana | ETU4758 | Soatiana RAJAONAH-RATSIMISETRA
+ |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/Harley-Ho/cantine-s3-Harley-Soatiana
 
 ---
 
