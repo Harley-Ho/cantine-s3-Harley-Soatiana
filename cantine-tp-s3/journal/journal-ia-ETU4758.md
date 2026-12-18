@@ -13,11 +13,11 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-17 14:47 | Gemini | avec quelle fonction transfomer un texte en date en php | gardee, car elle fonctionne(new DateTime()) | Lancement du code |  |
-| 2 | 2026-12-17 14:58 | Gemini | quelle fonction compte le nombre de caractere en php |  garde, car strlen() fonctionne | Lancement du code | |
-| 3 | 2026-12-17 15:00 | Gemini | quelle fonction pour verifier qu'un texte est composé uniquement de chiffres |  garde, car ca fonctionne(ctype_digit)| Lancement du code | |
-| 4 | 2026-12-17 15:17 | Gemini | fonction pour faire la difference entre deux dates et recuperer le nombre de jour |  garde, car diff() fonctionne et elle renvoie le nombre de jour par $days | Lancement du code | |
-| 5 | 2026-12-17 15:20 | Gemini | fonction qui verifie si une date existe | modifie, car il faut diviser la date en trois, on divise avec substr() | Lancement du code | |
+| 1 | 2026-12-17 14:47 | Gemini | avec quelle fonction transfomer un texte en date en php | gardee, car elle fonctionne(new DateTime()) | Lancement du code | 35297be  |
+| 2 | 2026-12-17 14:58 | Gemini | quelle fonction compte le nombre de caractere en php |  gardee, car strlen() fonctionne | Lancement du code | 35297be |
+| 3 | 2026-12-17 15:00 | Gemini | quelle fonction pour verifier qu'un texte est composé uniquement de chiffres |  gardee, car ca fonctionne(ctype_digit)| Lancement du code | 35297be |
+| 4 | 2026-12-17 15:17 | Gemini | fonction pour faire la difference entre deux dates et recuperer le nombre de jour |  gardee, car diff() fonctionne et elle renvoie le nombre de jour par $days | Lancement du code | 35297be |
+| 5 | 2026-12-17 15:20 | Gemini | fonction qui verifie si une date existe | modifie, car il faut diviser la date en trois, on divise avec substr() | Lancement du code | 35297be |
 
 
 ## Bilan personnel
