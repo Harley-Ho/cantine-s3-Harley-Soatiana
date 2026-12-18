@@ -15,7 +15,7 @@ Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 2026-12-18 15:28 | T2 | 35297be | N1-1 a N1-14 | Il fallait divise les erreurs dasn index |
-| 2026-12-18 16:38 | T4 |  | N1-15 a N1-24 | Tout es fonctionnel |
+| 2026-12-18 16:38 | T4 | 0000b3d | N1-15 a N1-24 | Tout es fonctionnel |
 ## Difficultés rencontrées
 
 (Un problème, la cause trouvée, la solution.)
